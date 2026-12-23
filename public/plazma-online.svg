@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="338" height="64" viewBox="0 0 338 64" role="img" aria-labelledby="brand">
+  <title id="brand">Плазма Онлайн — расходники для резки и сварки</title>
+  <rect width="64" height="64" rx="14" fill="#f31220"/>
+  <path fill="#fff" fill-rule="evenodd" d="M20 7h13.5C42.5 7 47 12 47 19.5S42.2 32 33.5 32H28v3c-2 .8-6 .8-8 0zm8 7v11h5.3c3.9 0 5.7-2.1 5.7-5.5S37 14 33.3 14z"/>
+  <g stroke="#fff" stroke-width="2.8" stroke-linecap="round">
+    <path d="M18 36q6 2 12 0m-12 4q6 2 12 0m-12 4q6 2 12 0m-12 4q6 2 12 0"/>
+  </g>
+  <path d="M20.5 51q3.5 1 7 0v3a3.5 3.5 0 0 1-7 0z" fill="#fff"/>
+  <g fill="#202020" font-family="Arial, Helvetica, sans-serif" font-weight="bold">
+    <text x="71" y="34" font-size="29" textLength="265" lengthAdjust="spacingAndGlyphs" stroke="#202020" stroke-width="1">ПЛАЗМА ОНЛАЙН</text>
+    <text x="72" y="54" font-size="15" textLength="255" lengthAdjust="spacingAndGlyphs" stroke="#202020" stroke-width=".27">расходники для резки и сварки</text>
+  </g>
+</svg>
